@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nabi Bio - Hayat Hikayesi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #000000 0%, #2d0000 50%, #000000 100%);
+            color: #ff4444;
+            line-height: 1.6;
+            min-height: 100vh;
+            padding: 15px;
+        }
+        
+        .container {
+            max-width: 750px;
+            margin: 0 auto;
+            background: rgba(0, 0, 0, 0.8);
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 8px 25px rgba(255, 0, 0, 0.2);
+            border: 2px solid #ff0000;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #ff0000;
+        }
+        
+        .logo {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            color: #ff0000;
+            text-shadow: 0 0 10px #ff0000;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 8px;
+            color: #ffffff;
+            font-weight: bold;
+            text-shadow: 0 0 5px #ff0000;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #ff6666;
+            font-style: italic;
+        }
+        
+        .contact-info {
+            background: rgba(255, 0, 0, 0.2);
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 8px;
+            border-left: 4px solid #ff0000;
+            text-align: center;
+        }
+        
+        .contact-info h3 {
+            color: #ffffff;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+        
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+        
+        .contact-link {
+            background: #ff0000;
+            color: #000000;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        
+        .contact-link:hover {
+            background: #ffffff;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 0, 0, 0.4);
+        }
+        
+        .story-content {
+            font-size: 1.05rem;
+            text-align: justify;
+            color: #ff8888;
+        }
+        
+        .story-content p {
+            margin-bottom: 18px;
+            padding: 0 5px;
+        }
+        
+        .highlight {
+            background: rgba(255, 0, 0, 0.15);
+            border-left: 4px solid #ff0000;
+            padding: 18px;
+            margin: 22px 0;
+            border-radius: 0 8px 8px 0;
+            font-style: italic;
+            color: #ffcccc;
+            box-shadow: 0 3px 10px rgba(255, 0, 0, 0.2);
+        }
+        
+        .skills-section {
+            margin: 35px 0;
+            padding: 22px;
+            background: rgba(255, 0, 0, 0.1);
+            border-radius: 10px;
+            border: 1px solid #ff0000;
+        }
+        
+        .skills-section h3 {
+            color: #ffffff;
+            margin-bottom: 18px;
+            text-align: center;
+            font-size: 1.4rem;
+            text-shadow: 0 0 5px #ff0000;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 12px;
+            margin-top: 18px;
+        }
+        
+        .skill-item {
+            background: rgba(255, 0, 0, 0.2);
+            padding: 14px;
+            border-radius: 6px;
+            text-align: center;
+            border: 1px solid #ff0000;
+            font-size: 0.95rem;
+            color: #ffcccc;
+            transition: all 0.3s ease;
+        }
+        
+        .skill-item:hover {
+            background: rgba(255, 0, 0, 0.4);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 0, 0, 0.3);
+        }
+        
+        .final-quote {
+            text-align: center;
+            font-size: 1.3rem;
+            font-style: italic;
+            margin: 35px 0;
+            padding: 25px;
+            background: linear-gradient(135deg, #ff0000 0%, #990000 100%);
+            color: #000000;
+            border-radius: 10px;
+            font-weight: bold;
+            text-shadow: 0 1px 2px rgba(255, 255, 255, 0.5);
+            box-shadow: 0 5px 15px rgba(255, 0, 0, 0.4);
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ff0000;
+            color: #ff6666;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .logo {
+                font-size: 2.8rem;
+            }
+            
+            .story-content {
+                font-size: 1rem;
+            }
+            
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-links {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">🎮</div>
+            <h1>Nabi Bio</h1>
+            <p class="subtitle">Hayat Hikayesi</p>
+        </header>
+        
+        <div class="contact-info">
+            <h3>İletişim Bilgileri</h3>
+            <p><strong>Telegram:</strong> @sukazatkinis</p>
+            <p><strong>Kanal:</strong> t.me/nabisystem</p>
+            <div class="contact-links">
+                <a href="https://t.me/sukazatkinis" class="contact-link">Telegram</a>
+                <a href="https://t.me/nabisystem" class="contact-link">Kanal</a>
+            </div>
+        </div>
+        
+        <div class="story-content">
+            <p>NABI SADECE DERDI OYUN OYNAMAK OLAN PUBG BAĞIMLISI BIR TDM SERSERISIYDI... TDM CI OLMA SEBEBI O ZAMANLAR CIHAZI KASDIĞI ICIN SADECE TDM OYNARMIŞ VE AILE SEBEPLERINDEN DOLAYI OKULA GITMIYOMUS OYUZDEN 7/24 OYUN OYNUYA BILIYORDU HEP OYNAMASI SAYESINDE TDM DE GELIŞMIS VE TURNUVALARA KATILARAK 1CI OLMUSDU, TAKI 2020'MININ SON AYLARINA GELINCEYE KADAR......😟</p>
+
+            <p>O GUN ILK DEFA BIR KIZLA TANIŞMIŞDI YANI ABLA KARDES GIBI YANLIS ANLAMAYIN O KIZINDA COK ESKI VE YAKIN ARKADASI VARMIS YAZILIM OKUYAN COCUKMUŞ O ABLAYLA VE YANLARINDA BI COCUK MACA GIRDILER AHHH O MAC HERSEYI DEGISTIRICEK MACDI...</p>
+
+            <div class="highlight">
+                O ARKADASINI BEKLEMEDIĞIMIZ IÇIN KIZA SINIRLI MESAJLAR GONDERMEYE BASLADI NABIDE BUNU ANLAYINCA O ZAMAN CIKALIM MACDAN FILAN DEDI AMA KIZ "YOK DEVAM EDELIM DEDI" DEVAM ETDILER MAC BITIKLERINDE O COCUK LOBIYE GELIP SINIRLI KONUSMAYLA BU COCUK ICINMI MACDAN CIKMADINMI DEDI?
+            </div>
+
+            <p>NABIDE BIR HUYU VAR AHHHH GUCU BILE OLMASA KORKAK CESARETIYLE HEP KAFA TUTAR CEKINMEZDI O ELEMANDA ONU FARKLI LOBIYE GECDILER TARTISMA FILAN OLDUKI YANI NEBI SANAL HAKKINDA HIC BISEY BILMIYO COCUK KORKUTMAYA CALISIYO NABIDE TIRSIYO AMA YINEDE GERI ADIM ATMADI COCUKLA DURMADAN 4GUN KAPISDILAR BAKDI ELEMAN NEBIYE ISTEDIĞI SEYI YAPDIRAMIYO, YAPAMIYO VE NEBININ BU KORKAK CESARETINDEN ETKILENDI VE ARKADAS OLMA KARARI ALDILAR NABIYE HESAP KARSILIĞINDA ONU PANEL VERECEĞINI HESAP CALA BILICEĞINI SOYLEYIP KANDIRIP PANELI VERDI NABIDE HESABI AMA NABI BAKDIKI ANALDIKI BUNLA HESAP CALINMAZ VE O ELEMANIN KAHBELIK YAPDIĞINI ANLADI AMA O ELEMANIN SAYESINDE NABI SANALA ILK ADIMINI ATMISDI 100BINLIK KISININ ICINE DUSMUSDU HIC BIR SEY BILMIYO VE KORKUYODU ACIKCASI BUNLAR KIM DIYE???</p>
+
+            <p>ORALARA TOOLAR BOTLAR ATILIYO ANLAMIYODU ZAMANLA 4TANE O ZAMANLARIN EN IYI LERIYLE KAPISDI SIMDIYE KADAR NE INFAZ EDILDI NEDE YENILDI😁 ABARTMIYORUM HEPSIDE COK ESKILERDENDI CC CANAVARLARI FILAN DIYORLARDI HATIRLAMIYORUM ISDE ONLARDA NEBININ BU KADAR DAYANIKLI OLMASINDAN ETKILENMISLERDIKI ONLARDA NEBIYI YANLARINA CEKDILDER ONA KODU BURANIN NERE OLDUGUNU NELER YAPILIR HEPSINI ANLATILAR KI NABIDE ARTIK KENDISI GELISMEYE BASLADI COK BUYUK KANALARDA ADMIN OLMUSDU KENDI KANALINI ACIP GELISTIRIYORDU KI BU ZAMANA KADAR BAYA KANALI PATLATMISDI CUNKU CAHILDI AMA HER HATASINDAN DERS CIKARIYODU VE NEBI PUBG SEVDASINDAN VAZ GECMEYIP HESAP CALMA ISINE BASLADI TAM OLARAK LUKS HESAPLAR CALIYODU HERKESI OLTALIYODU TOKATLAMA ANLICANIZ HESAPLARI YERI GELIR DAGITIYODU YADA KARDESLERINE VERIYODU YADA HESAP KARSILIĞINDA SAGLAM BISEY ALIYODU HEP GELISME KAFASINDAYDI SONRA ZATEN SANALDA BAYA GELISIM SAĞLADI</p>
+
+            <div class="skills-section">
+                <h3>VE ÖĞRENDİKLERİM</h3>
+                <div class="skills-grid">
+                    <div class="skill-item">İNFAZ SITELERI</div>
+                    <div class="skill-item">SORGU PANELERI</div>
+                    <div class="skill-item">SORGU APILERI</div>
+                    <div class="skill-item">DDOS TOOLARI</div>
+                    <div class="skill-item">PREMIUM PORXYLERE ERISIM SAGLAMA</div>
+                    <div class="skill-item">IYZICO GIBI BANKALARA BOT YAZMA</div>
+                    <div class="skill-item">SITELERDEN API CEKME</div>
+                    <div class="skill-item">OTO RAPOR BOTLARI</div>
+                    <div class="skill-item">BANNEDLIK</div>
+                    <div class="skill-item">OYUN KODLARI SATAN BAKIYELI SITELERDEN HESAP CEKME</div>
+                </div>
+            </div>
+
+            <div class="final-quote">
+                YANI BU SANALDA HERSEYI TADMIS BIRI VE ALLAHINDAN BASKA KIMSEYE BOĞUN EYMEMIS BIRISI😁
+            </div>
+        </div>
+        
+        <footer>
+            <p>Nabi Bio - Hayat Hikayesi | Tüm Hakları Saklıdır</p>
+        </footer>
+    </div>
+</body>
+</html>
